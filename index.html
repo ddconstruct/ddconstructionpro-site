@@ -49,6 +49,22 @@
   .contact a.mail { color:var(--white); font-size:1.1rem; }
   footer { background:var(--black); color:#bbb; text-align:center; padding:22px 16px; font-size:.95rem; }
   .float-call { position:fixed; bottom:18px; right:18px; background:var(--blue); color:var(--white); text-decoration:none; font-weight:bold; padding:14px 24px; border-radius:30px; font-size:1.1rem; box-shadow:0 4px 14px rgba(0,0,0,.35); z-index:20; border:2px solid var(--white); }
+
+  .symptoms { background:linear-gradient(135deg,#0033A0,#0077cc); max-width:none; color:#fff; }
+  .symptoms .inner,.how .inner,.faq .inner{max-width:1100px;margin:0 auto}
+  .symptoms h2{color:#fff}.symptoms .sub{color:#eaf2ff}
+  .sym-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+  .sym-grid a{background:#fff;color:#0033A0;text-decoration:none;font-weight:bold;padding:22px 16px;border-radius:12px;text-align:center;font-size:1.05rem;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+  .sym-grid a span{display:block;font-size:2rem;margin-bottom:8px}
+  .trust{background:#ff6b35;color:#fff;max-width:none;text-align:center;padding:28px 20px}
+  .trust .inner{max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;gap:14px;justify-content:center;font-weight:bold;font-size:1.05rem}
+  .how{background:#eef6ff;max-width:none}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+  .step{background:#fff;border-radius:12px;padding:24px;text-align:center}
+  .step b{display:inline-flex;width:48px;height:48px;border-radius:50%;background:#ff6b35;color:#fff;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:12px}
+  .faq details{background:#f2f4f8;border-radius:10px;padding:18px 20px;margin-bottom:12px}
+  .faq summary{font-weight:bold;color:#0033A0;cursor:pointer;font-size:1.1rem}
+  .areas li a{color:#0033A0;text-decoration:none}
   @media (max-width:600px){ .hero h1{font-size:2rem;} .hero p{font-size:1.1rem;} }
 </style>
 </head>
@@ -68,6 +84,21 @@
     <a class="call" href="https://estimate.ddconstructionpro.com/free-estimate">Get a Free Estimate Online</a>
   </div>
 </div>
+
+<section class="symptoms"><div class="inner">
+<h2>Start With What You're Seeing</h2>
+<p class="sub">Pick the problem. We'll inspect it free, find the cause, and give you written options and pricing before anything is scheduled.</p>
+<div class="sym-grid">
+<a href="https://estimate.ddconstructionpro.com/free-estimate"><span>💧</span>Water in the basement</a>
+<a href="https://estimate.ddconstructionpro.com/free-estimate"><span>🧱</span>Foundation cracks or bowing walls</a>
+<a href="https://estimate.ddconstructionpro.com/free-estimate"><span>🚪</span>Settling or sticking doors</a>
+<a href="https://estimate.ddconstructionpro.com/free-estimate"><span>🌫️</span>Musty smell or damp crawl space</a>
+<a href="https://estimate.ddconstructionpro.com/free-estimate"><span>🔧</span>Sump pump problems</a>
+</div></div></section>
+
+<section class="trust"><div class="inner">
+<span>✓ 25 years in the business</span><span>✓ Free inspection</span><span>✓ Written options &amp; pricing</span><span>✓ Dayton · Springboro · Northern Cincinnati</span><span>✓ Owingsville &amp; Mount Sterling, KY</span>
+</div></section>
 
 <section>
   <h2>Basement Waterproofing, Foundation Repair &amp; More</h2>
@@ -125,6 +156,17 @@
   </div>
 </section>
 
+
+<section class="how"><div class="inner">
+<h2>How It Works</h2>
+<p class="sub">Simple and straight — no pressure, no scare tactics.</p>
+<div class="steps">
+<div class="step"><b>1</b><h3>Free Inspection</h3><p>We come look at the basement or foundation and find what's really causing the problem.</p></div>
+<div class="step"><b>2</b><h3>Written Options &amp; Pricing</h3><p>You get your options and the price in writing before anything is scheduled.</p></div>
+<div class="step"><b>3</b><h3>The Work</h3><p>We do the job ourselves and clean up when we're done.</p></div>
+<div class="step"><b>4</b><h3>We Stand Behind It</h3><p>If water comes back, call us at 937-303-7003. How can I help you?</p></div>
+</div></div></section>
+
 <section class="about">
   <div class="inner">
     <h2>25 Years in the Business</h2>
@@ -135,22 +177,35 @@
 
 <section class="areas">
   <h2>Service Area</h2>
-  <p class="sub">Based in Springboro, working across the Dayton metro and northern Cincinnati suburbs:</p>
+  <p class="sub">Based in Springboro, working across the Dayton metro, northern Cincinnati suburbs, and Owingsville/Mount Sterling, Kentucky. Tap your town:</p>
   <ul>
-    <li>Dayton</li>
-    <li>Springboro</li>
-    <li>Centerville</li>
-    <li>Kettering</li>
-    <li>Miamisburg</li>
-    <li>Lebanon</li>
-    <li>Mason</li>
-    <li>Beavercreek</li>
+    <li><a href="service-areas/dayton.html">Dayton</a></li>
+    <li><a href="service-areas/springboro.html">Springboro</a></li>
+    <li><a href="service-areas/centerville.html">Centerville</a></li>
+    <li><a href="service-areas/kettering.html">Kettering</a></li>
+    <li><a href="service-areas/miamisburg.html">Miamisburg</a></li>
+    <li><a href="service-areas/lebanon.html">Lebanon</a></li>
+    <li><a href="service-areas/mason.html">Mason</a></li>
+    <li><a href="service-areas/beavercreek.html">Beavercreek</a></li>
     <li>Huber Heights</li>
     <li>Fairborn</li>
     <li>Franklin</li>
     <li>West Chester</li>
+    <li><a href="service-areas/middletown.html">Middletown</a></li>
+    <li><a href="service-areas/owingsville-ky.html">Owingsville, KY</a></li>
+    <li><a href="service-areas/mount-sterling-ky.html">Mount Sterling, KY</a></li>
   </ul>
 </section>
+
+
+<section class="faq"><div class="inner">
+<h2>Common Questions</h2>
+<details><summary>How much does basement waterproofing cost?</summary><p>There's no flat price — it depends on how much wall needs drainage, whether you need a sump pump, and whether the basement is finished. The free inspection gives you written options and pricing, so you know the number before you decide.</p></details>
+<details><summary>Is the inspection really free?</summary><p>Yes — free, no-obligation inspection. We find the cause and explain your options and pricing in writing.</p></details>
+<details><summary>How long does interior drainage take?</summary><p>Most interior drainage jobs take one to two days, depending on the size of the basement and the work needed.</p></details>
+<details><summary>Do you do bathrooms, kitchens, and concrete too?</summary><p>Yes. Basement waterproofing and foundation repair is our primary work, and we also do bathroom and kitchen remodeling, additions, full remodels, concrete, and brick, block, and stone.</p></details>
+<details><summary>What areas do you serve?</summary><p>Dayton, Springboro, and the northern Cincinnati suburbs in Ohio, plus Owingsville and Mount Sterling, Kentucky.</p></details>
+</div></section>
 
 <section class="contact">
   <h2>Get a Free Estimate</h2>
@@ -161,7 +216,7 @@
 </section>
 
 <footer>
-  D&amp;D Construction Company &middot; Springboro &amp; Dayton, Ohio &middot; 937-303-7003
+  D&amp;D Construction Company &middot; Springboro &amp; Dayton, Ohio &middot; 937-303-7003<br>How can I help you?<br><a href="service-areas/dayton.html" style="color:#7aa5ff">Dayton</a> &middot; <a href="service-areas/springboro.html" style="color:#7aa5ff">Springboro</a> &middot; <a href="service-areas/kettering.html" style="color:#7aa5ff">Kettering</a> &middot; <a href="service-areas/miamisburg.html" style="color:#7aa5ff">Miamisburg</a> &middot; <a href="service-areas/centerville.html" style="color:#7aa5ff">Centerville</a> &middot; <a href="service-areas/beavercreek.html" style="color:#7aa5ff">Beavercreek</a> &middot; <a href="service-areas/middletown.html" style="color:#7aa5ff">Middletown</a> &middot; <a href="service-areas/mason.html" style="color:#7aa5ff">Mason</a> &middot; <a href="service-areas/lebanon.html" style="color:#7aa5ff">Lebanon</a> &middot; <a href="service-areas/owingsville-ky.html" style="color:#7aa5ff">Owingsville</a> &middot; <a href="service-areas/mount-sterling-ky.html" style="color:#7aa5ff">Mount Sterling</a>
 </footer>
 
 <a class="float-call" href="tel:+19373037003">Call Now</a>
